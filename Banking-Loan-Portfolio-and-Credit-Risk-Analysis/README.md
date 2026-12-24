@@ -69,7 +69,7 @@ The historical default rate is calculated using closed loans.
 The defaulted loan amount represents loan amounts associated
 with defaulted records, not necessarily actual financial losses.
 
-## 📈 Dashboard Features
+# Dashboard Features
 
 The interactive Excel dashboard includes:
 
