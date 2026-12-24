@@ -1,10 +1,10 @@
 # Banking Loan Portfolio & Credit Risk Analysis
 
-### Microsoft Excel | Data Analytics Practice Project
+# Microsoft Excel | Data Analytics Practice Project
 
-**Business Domain:** Credit Risk, Finance and Banking Operations
+* Business Domain: * Credit Risk, Finance and Banking Operations
 
-## 📌 Project Overview
+# Project Overview
 
 This project focuses on analysing historical banking loan
 data to understand portfolio performance and identify
@@ -14,7 +14,7 @@ Using Microsoft Excel, I developed an interactive dashboard,
 calculated portfolio KPIs, analysed credit risk across
 different borrower segments, and documented business insights.
 
-## 🎯 Business Problem
+# Business Problem
 
 Financial institutions need to understand historical loan
 default patterns to monitor credit risk effectively.
@@ -27,11 +27,10 @@ This project explores the following questions:
 - How does default performance vary across states?
 - What insights can support better portfolio monitoring?
 
-## 🛠️ Tools and Techniques
+# Tools and Techniques
+*Tool:* Microsoft Excel
 
-**Tool:** Microsoft Excel
-
-**Techniques:**
+* Techniques: *
 - Data Cleaning and Preparation
 - IF, IFS, AND, OR Logic
 - SUMIFS, COUNTIFS, AVERAGEIFS
@@ -50,7 +49,7 @@ This project explores the following questions:
 - Financial Analysis
 - Dashboard Development
 
-## 📊 Portfolio Overview
+# Portfolio Overview
 
 | KPI | Value |
 |---|---:|
@@ -85,7 +84,7 @@ The interactive Excel dashboard includes:
 These visualizations help users explore historical
 credit risk patterns across different loan segments.
 
-## 🔍 Key Findings
+# Key Findings
 
 ### 1. Credit Grade and Default Risk
 
@@ -126,7 +125,7 @@ historical default-rate thresholds:
 These classifications are designed for exploratory
 analysis and are not validated lending risk standards.
 
-## 🧮 Loan EMI Calculator
+# Loan EMI Calculator
 
 The workbook also includes a loan EMI calculator.
 
@@ -146,7 +145,7 @@ The calculator estimates:
 It also includes comparisons across different interest
 rates and loan terms.
 
-## 💡 Business Recommendations
+# Business Recommendations
 
 Based on the descriptive analysis:
 
@@ -156,7 +155,7 @@ Based on the descriptive analysis:
 4. Use portfolio segmentation to support risk monitoring.
 5. Validate findings before making lending-policy decisions.
 
-## ⚠️ Project Limitations
+# Project Limitations
 
 - This project is based on historical loan data.
 - Current loans are excluded from closed-loan default rates.
@@ -166,25 +165,7 @@ Based on the descriptive analysis:
 - Actual financial losses cannot be established from
   original loan amounts alone.
 
-## 📁 Workbook Structure
-
-| Worksheet | Purpose |
-|---|---|
-| Dashboard | Interactive portfolio visualizations |
-| KPIs | Portfolio and credit-grade metrics |
-| Pivots | PivotTable-based analysis |
-| EMI_Calculator | Loan repayment calculations |
-| Risk_Analysis | Findings and recommendations |
-| Lookup | Credit-grade risk classifications |
-| Bank_loan_data | Prepared analytical dataset |
-| Raw_data | Original dataset |
-
-## 📚 Dataset
-
-The dataset source and redistribution permissions
-are being verified before the workbook is published.
-
-## 🚀 Learning Outcomes
+# Learning Outcomes
 
 Through this practice project, I strengthened my understanding of:
 
@@ -195,15 +176,12 @@ Through this practice project, I strengthened my understanding of:
 - Communicating findings and recommendations
 - Developing Excel-based financial calculations
 
-## 👨‍💻 Author
-
-**Chetan Shankar Landge**
+* Chetan Shankar Landge *
 
 Aspiring Data Analyst | B.Sc. Computer Science Graduate
 
 [Connect with me on LinkedIn](https://linkedin.com/in/chetan-landge-85026629a)
 
 ---
-
-*This is a personal learning project created to develop
+*This is a practice learning project created to develop
 practical data analytics skills.*
