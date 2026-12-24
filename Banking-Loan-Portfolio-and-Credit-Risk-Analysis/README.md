@@ -30,7 +30,7 @@ This project explores the following questions:
 # Tools and Techniques
 *Tool:* Microsoft Excel
 
-* Techniques: *
+* Techniques: 
 - Data Cleaning and Preparation
 - IF, IFS, AND, OR Logic
 - SUMIFS, COUNTIFS, AVERAGEIFS
