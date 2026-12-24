@@ -2,7 +2,7 @@
 
 # Microsoft Excel | Data Analytics Practice Project
 
-* Business Domain: * Credit Risk, Finance and Banking Operations
+Business Domain: Credit Risk, Finance and Banking Operations
 
 # Project Overview
 
