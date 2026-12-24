@@ -176,7 +176,7 @@ Through this practice project, I strengthened my understanding of:
 - Communicating findings and recommendations
 - Developing Excel-based financial calculations
 
-* Chetan Shankar Landge *
+Chetan Shankar Landge 
 
 Aspiring Data Analyst | B.Sc. Computer Science Graduate
 
